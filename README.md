@@ -53,7 +53,7 @@ The analysis focuses on identifying:
 ## Project Structure
 
 ```text
-Task_2_Sales_Data_Analysis/
+Sales-Data-Analysis/
 │
 ├── Ecommerce_Project.ipynb
 ├── outputs/
